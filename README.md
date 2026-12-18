@@ -1,3 +1,5 @@
+this repo has mostly been superseded by [nbt-evo-toolkit](https://github.com/vandelayautollc/nbt-evo-toolkit)
+
 # NBT EVO Reversing Work
 Some notes on FSC certstore patching
 
